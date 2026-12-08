@@ -38,4 +38,4 @@ python3 -m unittest discover -s tests -v
 - `examples/network.conf` — настройки сетевого сервиса и мониторинга.
 - `examples/university.conf` — настройки аудитории и расписания.
 
-https://github.com/funtivortroman2007-web/conf_home_work/tree/master/DZ
+https://github.com/funtivortroman2007-web/conf_home_work
